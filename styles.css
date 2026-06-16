@@ -1,0 +1,88 @@
+SS
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: Arial, sans-serif;
+  background-color:#0F9977;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1em;
+}
+ 
+.contenedor {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0.13em 0.6em rgba(0, 0, 0, 0.1);
+  padding: 2em;
+  width: 100%;
+  max-width: 400px;
+}
+ 
+h1 {
+  text-align: center;
+  color: black;
+  margin-bottom: 1em;
+  font-size: 1.4em;
+  text-transform: uppercase;
+}
+ 
+.campo {
+  margin-bottom: 1em;
+  display: flex;
+  flex-direction: column;
+}
+ 
+label {
+  margin-bottom: 0.25em;
+  font-weight: bold;
+  color: black;
+}
+ 
+input,
+select {
+  padding: 0.5em;
+  border: 0.05em solid #ccc;
+  border-radius: 0.25em;
+  font-size: 1em;
+}
+ 
+input:focus,
+select:focus {
+  outline: 0.25em solid #4a90d9;
+  border-color: #4a90d9;
+}
+ 
+.campo-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5em;
+}
+ 
+.campo-checkbox label {
+  margin-bottom: 0;
+}
+ 
+.error {
+  color: #d32f2f;
+  font-size: 0.8em;
+  margin-top: 0.25em;
+  min-height: 1em;
+}
+ 
+button {
+  width: 100%;
+  padding: 1em;
+  background-color: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 0.25em;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 1em;
+}
