@@ -1,0 +1,175 @@
+body {
+    background-color: rgb(40, 40, 48);
+    margin: 0;
+}
+
+input,
+select {
+    background-color: rgb(40, 40, 48);
+    color: white;
+}
+
+input[type="checkbox"] {
+    width: 1.2rem;
+    height: 1.2rem;
+    cursor: pointer;
+    accent-color: rgb(132, 163, 221);
+}
+
+.titulo-principal {
+    font-size: 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+.formulario {
+    padding: 2.5rem;
+    margin: 1.25rem auto;
+    background-color: rgb(132, 163, 221);
+    border: solid;
+    border-color: black;
+    width: min(90vw, 50rem);
+    display: flex;
+    flex-direction: column;
+}
+
+.linea-formulario {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    width: 100%;
+    margin-left: 6.25rem;
+}
+
+.linea-formulario label {
+    width: 5rem;
+    margin-right: 0.625rem;
+    color: white;
+    font-size: large;
+}
+
+#mensaje {
+    width: 100%;
+    max-width: 25rem;
+    height: 5rem;
+    padding: 0.4rem;
+    box-sizing: border-box;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto input[type="tel"],
+.formulario-contacto textarea {
+    width: 100%;
+    max-width: 25rem;
+    background-color: rgb(40, 40, 48);
+    color: white;
+    border-radius: 0.625rem;
+    padding: 0.8rem;
+    border: 0.0625rem solid rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 8rem;
+    resize: none;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto input[type="tel"] {
+    height: 1rem;
+}
+
+.error {
+    color: rgb(255, 100, 100);
+    font-size: 0.8rem;
+    margin-left: 0.5rem;
+}
+
+.botones-formulario {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+    width: 100%;
+}
+
+.botones-formulario button {
+    cursor: pointer;
+    padding: 0.625rem 1.875rem;
+    font-weight: bold;
+    width: min(100%, 20rem);
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 0.0625rem solid rgba(31, 50, 134, 0.692);
+    border-radius: 0.5rem;
+    transition: background-color 0.3s;
+}
+
+.botones-formulario button:hover {
+    background-color: rgb(166, 180, 206);
+    color: black;
+}
+
+/* ============================================
+   RESPONSIVE - TABLET (768px)
+   ============================================ */
+@media (max-width: 768px) {
+    .formulario {
+        padding: 1.5rem;
+        width: 95vw;
+    }
+
+    .linea-formulario {
+        flex-direction: column;
+        margin-left: 0;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .linea-formulario label {
+        width: 100%;
+    }
+
+    .botones-formulario {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .titulo-principal h2 {
+        font-size: 1.5rem;
+    }
+
+    .titulo-principal h3 {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================
+   RESPONSIVE - MÓVIL (480px)
+   ============================================ */
+@media (max-width: 480px) {
+    .formulario {
+        padding: 1rem;
+        width: 100vw;
+        border-left: none;
+        border-right: none;
+        margin: 0.5rem 0;
+    }
+
+    .titulo-principal h2 {
+        font-size: 1.2rem;
+    }
+
+    .formulario-contacto input[type="text"],
+    .formulario-contacto input[type="email"],
+    .formulario-contacto input[type="tel"],
+    .formulario-contacto textarea {
+        max-width: 100%;
+    }
+
+    #mensaje {
+        max-width: 100%;
+    }
+}
